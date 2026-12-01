@@ -1,3 +1,5 @@
 streamlit
-transformers
 torch
+transformers
+accelerate
+huggingface_hub
